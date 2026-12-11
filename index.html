@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VietMap</title>
+<meta name="description" content="Khám phá Việt Nam trên bản đồ: 34 tỉnh thành, danh lam thắng cảnh, di tích và đặc sản.">
+<meta property="og:title" content="VietMap — Bản đồ số Việt Nam">
+<meta property="og:description" content="Khám phá Việt Nam, từ bản đồ đến từng địa điểm.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%234f6451'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23f5f2ea' font-family='Georgia'%3EV%3C/text%3E%3C/svg%3E">
+<meta name="claude:search" content="Bản demo bản đồ số Việt Nam: xem 34 tỉnh thành trên bản đồ 2D, tìm địa điểm mẫu, lưu, tạo bộ sưu tập, đóng góp địa điểm từ link Google Maps và duyệt thử. Phong cách atlas và tạp chí du lịch.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-skip>Bỏ qua điều hướng</a>
+<header class="top">
+  <a class="logo" href="#/">Viet<em>Map</em></a>
+  <nav class="topnav" aria-label="Chính">
+    <a href="#/" data-nav="map">Bản đồ</a><a href="#/explore" data-nav="home">Khám phá</a>
+    <a href="#/provinces" data-nav="provinces">Tỉnh thành</a><a href="#/collections" data-nav="collections">Bộ sưu tập</a>
+    <a href="#/about" data-nav="about">Giới thiệu</a>
+  </nav>
+  <div class="topact"><a class="btn primary sm" href="#/contribute">Đóng góp</a><a class="btn ghost sm" href="#/saved" data-nav="saved">Của tôi</a></div>
+</header>
+<main id="main" tabindex="-1"></main>
+<nav class="bottom" aria-label="Di động">
+  <a href="#/" data-nav="map">Bản đồ</a><a href="#/explore" data-nav="home">Khám phá</a><a href="#/saved" data-nav="saved">Đã lưu</a><a href="#/contribute" data-nav="contribute">Thêm</a><a href="#/profile" data-nav="profile">Hồ sơ</a>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="js/data/provinces.geo.js"></script>
+<script src="js/data/neighbors.geo.js"></script>
+<script src="js/data/content.js"></script>
+<script src="js/core.js"></script>
+<script src="js/map.js"></script>
+<script src="js/pages.js"></script>
+</body>
+</html>
